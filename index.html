@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nubo — Home Photo Cloud With Zero Subscriptions | From €69</title>
+  <meta name="description" content="Back up your phone photos automatically over home Wi-Fi using a hidden microSD card, USB drive, or SSD you already own. Zero monthly fees." />
+  <link rel="icon" type="image/svg+xml" href="./assets/nubo-icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Top Announcement -->
+  <div class="top-bar">
+    <span class="dot-live" aria-hidden="true"></span>
+    <span data-i18n="top_bar">Kickstarter Pre-Launch · Launching April 2027 (EU &amp; UK shipping Sep 2027) · 50 Super Early Bird units at €69</span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <svg width="34" height="34" viewBox="0 0 192 192" fill="none" aria-hidden="true">
+          <rect width="192" height="192" rx="44" fill="#f8f9f8"/>
+          <rect x="3" y="3" width="186" height="186" rx="41" fill="none" stroke="#dfe5e1" stroke-width="2"/>
+          <g transform="translate(16 18.5) scale(2.5)">
+            <circle cx="19" cy="39" r="9" fill="#2f664d"/>
+            <circle cx="29" cy="27" r="13" fill="#2f664d"/>
+            <circle cx="44" cy="38" r="10" fill="#2f664d"/>
+            <rect x="19" y="38" width="25" height="10" fill="#2f664d"/>
+            <path d="M 27.5 34.5 V 31 A 4.5 4.5 0 0 1 36.5 31 V 34.5" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round"/>
+            <rect x="25" y="34.2" width="14" height="10.2" rx="2.6" fill="#ffffff"/>
+            <circle cx="32" cy="39.3" r="1.9" fill="#b8895c"/>
+          </g>
+        </svg>
+        <span>Nubo</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#how" data-i18n="nav_how">How it works</a>
+        <a href="#video" data-i18n="nav_video">Video</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#compare" data-i18n="nav_compare">3-Year Savings</a>
+        <a href="#rewards" data-i18n="nav_rewards">Rewards</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="it" aria-pressed="false">IT</button>
+        </div>
+        <a href="#notify" class="btn btn-primary btn-sm" data-i18n="nav_cta">Reserve €69</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="hero_badge">Private Home Cloud · 100% Local-First</span>
+
+          <h1 class="hero-title" data-i18n="hero_title">Stop paying monthly rent for your own memories.</h1>
+          <p class="hero-sub" data-i18n="hero_sub">Nubo ships without built-in storage: just add your own hidden microSD card, USB drive, or SSD. Back up photos automatically over home Wi-Fi — silent, private, and €0/month forever.</p>
+
+          <!-- Pre-Launch Waitlist -->
+          <div id="notify" class="waitlist-card">
+            <div class="waitlist-head">
+              <span data-i18n="form_kicker">Kickstarter Day-1 Alert (April 2027)</span>
+              <span class="tier-pill" id="selected-tier-pill" data-i18n="tier_pill_default">Super Early Bird €69 · 50 units</span>
+            </div>
+
+            <form id="waitlist-form" class="waitlist-form">
+              <div class="waitlist-row">
+                <input id="lead-email" class="waitlist-input" type="email" required autocomplete="email" data-i18n-placeholder="form_placeholder" placeholder="Enter your email for launch alert..." />
+                <button type="submit" id="waitlist-submit-btn" class="btn btn-primary" data-i18n="form_cta">Notify me on launch</button>
+              </div>
+              <label class="gdpr-check">
+                <input id="gdpr-consent" type="checkbox" required />
+                <span data-i18n="gdpr_label">I agree to receive Nubo launch updates (1-click unsubscribe anytime).</span>
+              </label>
+              <p id="waitlist-error" class="waitlist-error hidden" role="alert"></p>
+            </form>
+
+            <div class="drive-survey">
+              <span class="drive-survey-label" data-i18n="survey_label">Storage not included — which drive will you add?</span>
+              <div class="chip-row" role="group" aria-label="Drive type">
+                <button type="button" class="chip" data-drive="microsd" data-i18n="chip_microsd">Flush microSD card</button>
+                <button type="button" class="chip" data-drive="usb" data-i18n="chip_usb">USB flash drive</button>
+                <button type="button" class="chip" data-drive="ssd" data-i18n="chip_ssd">Portable USB SSD</button>
+                <button type="button" class="chip selected" data-drive="unsure" data-i18n="chip_unsure">Decide later</button>
+              </div>
+            </div>
+
+            <div id="waitlist-success" class="waitlist-success hidden">
+              <h3 data-i18n="success_title">You're on the Day-1 launch list</h3>
+              <p id="waitlist-success-detail" data-i18n="success_desc">We'll email you once before Kickstarter opens in April 2027 so you don't miss the 50 Super Early Bird units at €69.</p>
+              <div class="success-actions">
+                <button type="button" id="copy-share-btn" class="btn btn-secondary btn-sm" data-i18n="success_copy">Copy page link</button>
+                <button type="button" id="edit-email-btn" class="btn btn-secondary btn-sm" data-i18n="success_edit">Change email</button>
+              </div>
+            </div>
+
+            <p class="waitlist-note" id="waitlist-note" data-i18n="form_note">No spam, no card needed. Storage (microSD / USB / SSD) is added separately by you.</p>
+            <div class="waitlist-legal">
+              <button type="button" class="link-btn" data-open-privacy data-i18n="privacy_link">Privacy Notice (GDPR)</button>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">8 × 8 × 3 cm</span>
+              <span class="metric-lbl" data-i18n="m_size">Compact for any shelf</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">~2–4 W</span>
+              <span class="metric-lbl" data-i18n="m_power">Silent, fanless always-on</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">€0 / mo</span>
+              <span class="metric-lbl" data-i18n="m_sub">No cloud fees ever</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img src="./assets/nubo-hero.jpg" alt="Nubo product concept render on Scandinavian desk beside smartphone and plant" />
+          </div>
+          <div class="hero-caption">
+            <span data-i18n="hero_cap_left">Product design render · Software &amp; Android app live today</span>
+            <span class="mono" data-i18n="hero_cap_right">EU &amp; UK Launch · Sep 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 21-Second Bilingual Reel Preview -->
+    <section id="video" class="section video-section">
+      <div class="container video-grid">
+        <div class="video-copy">
+          <span class="section-kicker" data-i18n="vid_kicker">21-Second Preview</span>
+          <h2 class="section-title" data-i18n="vid_title">See how Nubo replaces monthly cloud fees</h2>
+          <p class="section-desc" data-i18n="vid_desc">No server rack, no router setup, and no cloud bills. Watch the full flow from flush microSD to family profiles and one-tap space cleanup.</p>
+
+          <ul class="video-bullets">
+            <li data-i18n="vid_b1">Automatic Wi-Fi backup when you get home</li>
+            <li data-i18n="vid_b2">Private family profiles with personal PIN</li>
+            <li data-i18n="vid_b3">€69 once (+ your microSD/USB) vs €360 over 3 years of 2 TB cloud</li>
+          </ul>
+
+          <a href="#notify" class="btn btn-primary" data-i18n="vid_cta">Reserve €69 tier →</a>
+        </div>
+
+        <div class="reel-stage">
+          <div class="reel-frame">
+            <video
+              id="nubo-reel-video"
+              class="reel-video"
+              preload="none"
+              playsinline
+              poster="./assets/nubo-reel-poster-en.jpg"
+              src="./video/nubo_reel_en.mp4"
+            ></video>
+            <button type="button" id="reel-play-btn" class="reel-play-overlay" aria-label="Play 21-second Nubo video">
+              <span class="reel-play-circle" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 20,12 8,19"/></svg>
+              </span>
+              <span class="reel-play-pill" data-i18n="vid_play">Watch 21s Reel</span>
+            </button>
+          </div>
+          <p class="reel-caption mono" data-i18n="vid_caption">21s · Click to play with sound · Switches EN/IT</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Everyday Living-Room Design & Clean Rear Ports -->
+    <section class="section section-sand">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="gallery_kicker">Designed for living rooms</span>
+          <h2 class="section-title" data-i18n="gallery_title">Fits on any shelf. Holds every memory inside.</h2>
+          <p class="section-desc" data-i18n="gallery_desc">Instead of forcing pricey built-in storage, Nubo stays affordable because you slip in your own hidden microSD card or plug in any USB drive or SSD.</p>
+        </div>
+
+        <div class="photo-trio">
+          <article class="photo-card">
+            <img src="./assets/nubo-hand.jpg" alt="Palm-sized light-oak Nubo product design render" />
+            <div class="photo-card-body">
+              <h3 data-i18n="g1_title">Small footprint, zero clutter</h3>
+              <p data-i18n="g1_desc">At 8 × 8 × 3 cm with soft silicone feet, it blends quietly beside books and plants — no noisy fans or glaring lights.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <img src="./assets/nubo-desk.jpg" alt="Nubo rear panel design render with flush microSD slot, USB-A ports with silicone dust cap, USB-C power port, and silicone feet" />
+            <div class="photo-card-body">
+              <h3 data-i18n="g2_title">Flush microSD + 2× USB-A</h3>
+              <p data-i18n="g2_desc">Slide a microSD card flush in back so nothing sticks out, and keep both USB ports ready for external SSDs or 2× mirror backup.</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <img src="./assets/nubo-ssd.jpg" alt="Nubo product concept render connected to portable USB SSD" />
+            <div class="photo-card-body">
+              <h3 data-i18n="g3_title">Plain folders, never locked in</h3>
+              <p data-i18n="g3_desc">The system lives on internal memory while your photos stay inside clean /photos/YYYY/MM/ folders readable on any PC or Mac.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Rear Ports Diagram -->
+        <div class="alu-blueprint">
+          <div class="alu-blueprint-head">
+            <h3 data-i18n="bp_title">Clean front. Every port neatly tucked in back.</h3>
+            <span class="alu-pill" data-i18n="bp_pill">microSD (hidden) · 2× USB-A · USB-C</span>
+          </div>
+
+          <div class="alu-blueprint-grid">
+            <div class="alu-svg-wrap">
+              <svg viewBox="0 0 640 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nubo rear view schematic showing USB-C power port, hidden flush microSD slot, dual USB-A ports with silicone dust cap, and silicone feet">
+                <defs>
+                  <linearGradient id="oakTop" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#DFC49B" />
+                    <stop offset="55%" stop-color="#CCA877" />
+                    <stop offset="100%" stop-color="#B9915E" />
+                  </linearGradient>
+                  <linearGradient id="backPlate" x1="0" y1="0" x2="1" y2="0.4">
+                    <stop offset="0%" stop-color="#EAECEF" />
+                    <stop offset="50%" stop-color="#D7DCE2" />
+                    <stop offset="100%" stop-color="#E4E7EC" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Desk line -->
+                <line x1="24" y1="234" x2="616" y2="234" stroke="#C8D2CC" stroke-width="2" stroke-dasharray="6 5" />
+
+                <!-- Silicone feet raising unit cleanly -->
+                <rect x="96" y="220" width="44" height="14" rx="5" fill="#44403C" />
+                <rect x="500" y="220" width="44" height="14" rx="5" fill="#44403C" />
+
+                <!-- Compact Wood Body -->
+                <path d="M56 76 C56 46 80 26 110 26 L530 26 C560 26 584 46 584 76 L584 208 L56 208 Z" fill="url(#oakTop)" stroke="#A77E4D" stroke-width="2" />
+                <path d="M90 52 Q260 44 548 54" stroke="#B68C58" stroke-width="1.3" opacity="0.55" />
+                <path d="M84 72 Q320 80 554 68" stroke="#B68C58" stroke-width="1.2" opacity="0.45" />
+
+                <!-- Clean Recessed Back & Base Panel -->
+                <rect x="74" y="88" width="492" height="120" rx="14" fill="url(#backPlate)" stroke="#A5ACB6" stroke-width="2" />
+                <rect x="64" y="208" width="512" height="12" rx="4" fill="#C9CFD7" stroke="#9EA5AF" stroke-width="1.5" />
+
+                <!-- 1. USB-C 5V Power Port -->
+                <rect x="116" y="136" width="52" height="22" rx="11" fill="#292524" stroke="#78818D" stroke-width="1.5" />
+                <rect x="128" y="145" width="28" height="4" rx="2" fill="#A8A29E" />
+                <text x="142" y="182" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB-C 5V</text>
+
+                <!-- 2. Flush microSD Slot + Card -->
+                <rect x="210" y="140" width="76" height="13" rx="3" fill="#292524" stroke="#78818D" stroke-width="1.5" />
+                <rect x="220" y="143" width="56" height="7" rx="1.5" fill="#1C1917" />
+                <path d="M226 144 L270 144 L270 155 L226 155 Z" fill="#3B3734" stroke="#D9A045" stroke-width="1" />
+                <text x="248" y="182" text-anchor="middle" fill="#2F664D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">microSD</text>
+
+                <!-- 3. USB-A Port 1 -->
+                <rect x="330" y="131" width="76" height="30" rx="4" fill="#292524" stroke="#78818D" stroke-width="1.5" />
+                <rect x="338" y="137" width="60" height="8" rx="1.5" fill="#2563EB" opacity="0.85" />
+                <text x="368" y="182" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB-A 1</text>
+
+                <!-- 4. USB-A Port 2 (Silicone Dust Cap fitted) -->
+                <rect x="434" y="131" width="76" height="30" rx="5" fill="#57534E" stroke="#292524" stroke-width="1.5" />
+                <rect x="444" y="139" width="56" height="14" rx="3" fill="#44403C" />
+                <text x="472" y="182" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB-A 2 (CAP)</text>
+
+                <text x="320" y="114" text-anchor="middle" fill="#575F6B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">NUBO · CE · QR</text>
+                <text x="320" y="60" text-anchor="middle" fill="#5E4020" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">NUBO · REAR VIEW</text>
+                <text x="320" y="258" text-anchor="middle" fill="#57534E" font-family="JetBrains Mono, monospace" font-size="10.5">Silicone feet · Clean back panel</text>
+              </svg>
+            </div>
+
+            <div class="alu-callouts">
+              <div class="alu-callout">
+                <strong data-i18n="bp_c1_t">Hidden microSD Slot</strong>
+                <span data-i18n="bp_c1_d">Click your own microSD card flush inside the back panel (up to 1.5 TB) with nothing sticking out.</span>
+              </div>
+              <div class="alu-callout">
+                <strong data-i18n="bp_c2_t">2× USB-A + Silicone Dust Caps</strong>
+                <span data-i18n="bp_c2_d">Plug in a portable SSD or run 1-click 2× backup onto a spare USB drive; close unused ports with included silicone caps.</span>
+              </div>
+              <div class="alu-callout">
+                <strong data-i18n="bp_c3_t">Silent &amp; Raised on Silicone Feet</strong>
+                <span data-i18n="bp_c3_d">No fans and no scratching — four soft silicone feet lift the base slightly for quiet passive airflow.</span>
+              </div>
+              <div class="alu-callout">
+                <strong data-i18n="bp_c4_t">Fast Home Wi-Fi 6</strong>
+                <span data-i18n="bp_c4_d">Designed so wireless signal stays strong behind furniture or TV cabinets anywhere in your home.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="how_kicker">60-Second Setup</span>
+          <h2 class="section-title" data-i18n="how_title">Three quiet steps. Then forget about it.</h2>
+          <p class="section-desc" data-i18n="how_desc">Built around local-first reliability — no router port-forwarding and no corporate relay servers.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="s1_title">Insert microSD (or USB/SSD) &amp; power</h3>
+            <p data-i18n="s1_desc">Click your microSD card into the back slot (or plug in a USB SSD), connect the 90° USB-C cable, and select your Wi-Fi once.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="s2_title">Zero-IP auto discovery</h3>
+            <p data-i18n="s2_desc">Open the Nubo app at home: it finds your box automatically over UDP and local Wi-Fi — never type an IP address again.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="s3_title">Auto backup &amp; Free Space</h3>
+            <p data-i18n="s3_desc">Camera and WhatsApp folders back up to your private family profile, and one tap frees gigabytes safely off your phone.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Savings Calculator -->
+    <section id="compare" class="section section-sand">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="comp_kicker">Stop the subscription treadmill</span>
+          <h2 class="section-title" data-i18n="comp_title">One purchase instead of endless monthly rent</h2>
+          <p class="section-desc" data-i18n="comp_desc">Compare what keeping 2 TB of family photos costs over time.</p>
+        </div>
+
+        <div class="calc-controls" role="group" aria-label="Timeframe">
+          <button type="button" class="calc-btn" data-years="1" data-i18n="yr_1">1 Year</button>
+          <button type="button" class="calc-btn active" data-years="3" data-i18n="yr_3">3 Years</button>
+          <button type="button" class="calc-btn" data-years="5" data-i18n="yr_5">5 Years</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th data-i18n="th_sol">Solution</th>
+                <th data-i18n="th_where">Where photos live</th>
+                <th data-i18n="th_cost">Total Cost</th>
+                <th data-i18n="th_ease">Setup</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong data-i18n="r_cloud_name">Google One / iCloud+ (2 TB)</strong></td>
+                <td data-i18n="r_cloud_where">External corporate servers</td>
+                <td class="price-bad mono" id="calc-cloud-cost">€359.64</td>
+                <td data-i18n="r_cloud_ease">Simple, recurring bill</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="r_nas_name">Traditional Multi-Bay NAS</strong></td>
+                <td data-i18n="r_nas_where">Noisy box at home</td>
+                <td class="mono" data-i18n="r_nas_cost">€250–450 + drives</td>
+                <td data-i18n="r_nas_ease">Complex networking</td>
+              </tr>
+              <tr class="row-highlight">
+                <td><strong data-i18n="r_nv_early">Nubo (Super Early Bird)</strong></td>
+                <td data-i18n="r_nv_where">100% private in your home</td>
+                <td class="price-good mono" data-i18n="r_nv_early_cost">€69 once (+ your microSD/USB)</td>
+                <td data-i18n="r_nv_ease">Ready in 60 seconds</td>
+              </tr>
+              <tr class="row-highlight">
+                <td><strong data-i18n="r_nv_std">Nubo (Kickstarter Edition)</strong></td>
+                <td data-i18n="r_nv_where2">100% private in your home</td>
+                <td class="price-good mono" data-i18n="r_nv_std_cost">€89 once (+ your microSD/USB)</td>
+                <td data-i18n="r_nv_ease2">Zero-IP auto setup</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="savings-banner" id="calc-savings">You save €290.64 over 3 years vs Google One / iCloud+ 2 TB (€69 Super Early Bird + your microSD/USB).</div>
+      </div>
+    </section>
+
+    <!-- Working Today Features + Interactive Phone Mockup -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="feat_kicker">Software Built &amp; Running Today (v1.5)</span>
+          <h2 class="section-title" data-i18n="feat_title">Software crafted around real families</h2>
+          <p class="section-desc" data-i18n="feat_desc">Before manufacturing batch hardware, we built the real server and native Android app first — everything below runs today.</p>
+        </div>
+
+        <div class="features-layout">
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="f1_t">Family Profiles &amp; PIN</h3>
+                <p data-i18n="f1_d">Separate libraries per family member on the same storage, protected by a personal numeric PIN over PBKDF2 hashing.</p>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="f2_t">Zero-IP Wi-Fi Discovery</h3>
+                <p data-i18n="f2_d">Automatic UDP broadcast and subnet fallback locates your box instantly if your router assigns a new IP.</p>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M9 12l2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="f3_t">SHA-256 Free Up Space</h3>
+                <p data-i18n="f3_d">Verifies every file hash live with Nubo before cleanup, keeps your last 30 days on phone by default.</p>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="f4_t">Google Takeout .zip Import</h3>
+                <p data-i18n="f4_d">Escape Google Photos in one click while preserving original capture timestamps from JSON sidecars and albums.</p>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="f5_t">100% Local-First + Optional Tunnel</h3>
+                <p data-i18n="f5_d">Home-Wi-Fi first for zero server overhead; power users can still attach personal Tailscale or WireGuard tunnels.</p>
+              </div>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="9" height="12" rx="2"/><rect x="13" y="6" width="9" height="12" rx="2"/><path d="M7 10v4"/><path d="M17 10v4"/></svg>
+              </div>
+              <div>
+                <h3 data-i18n="f6_t">Dual-Drive 2× Backup</h3>
+                <p data-i18n="f6_d">Run your daily vault on flush microSD and plug any spare USB/SSD into USB-A to duplicate your entire archive in one click.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Interactive Phone Preview -->
+          <aside class="phone-panel" aria-label="Interactive Nubo v1.5 app preview">
+            <div class="phone-tabs" role="tablist">
+              <button type="button" class="phone-tab active" data-tab="pin" data-i18n="ptab_pin">Family PIN</button>
+              <button type="button" class="phone-tab" data-tab="sync" data-i18n="ptab_sync">Zero-IP Sync</button>
+              <button type="button" class="phone-tab" data-tab="freespace" data-i18n="ptab_free">Free Space</button>
+            </div>
+
+            <div class="phone-screen" id="phone-screen-pin">
+              <div class="phone-status">
+                <span>Nubo v1.5</span>
+                <span class="badge-lan" data-i18n="p_lan_ok">● Home Wi-Fi</span>
+              </div>
+              <div class="mock-profile-list">
+                <div class="mock-profile-item">
+                  <span><span class="mock-avatar" style="background:#a8d5ba;color:#16261d" data-i18n="p_prof1_init">M</span><span data-i18n="p_prof1_name">Mom</span></span>
+                  <span class="mono" data-i18n="p_pin_on">PIN Lock ✓</span>
+                </div>
+                <div class="mock-profile-item">
+                  <span><span class="mock-avatar" style="background:#b8d4e8;color:#182430" data-i18n="p_prof2_init">D</span><span data-i18n="p_prof2_name">Dad</span></span>
+                  <span class="mono" data-i18n="p_pin_on2">PIN Lock ✓</span>
+                </div>
+              </div>
+              <div class="mock-pin-box" data-i18n="p_pin_note">Each profile only sees and verifies its own photos. Guests on your Wi-Fi hit the lock screen.</div>
+            </div>
+
+            <div class="phone-screen hidden" id="phone-screen-sync">
+              <div class="phone-status">
+                <span>Android Auto-Sync</span>
+                <span class="badge-lan">UDP 41234 ✓</span>
+              </div>
+              <div class="mock-row">
+                <span data-i18n="p_disc_lbl">Auto-discovered LAN</span>
+                <span class="mono">192.168.1.9</span>
+              </div>
+              <div class="mock-row">
+                <span>DCIM / Camera</span>
+                <span class="mock-pill-on" data-i18n="p_on">ON</span>
+              </div>
+              <div class="mock-row">
+                <span>WhatsApp Images &amp; Video</span>
+                <span class="mock-pill-on" data-i18n="p_on2">ON</span>
+              </div>
+              <div class="mock-pin-box" data-i18n="p_sync_note">Runs automatically when back on home Wi-Fi with SHA-256 deduplication.</div>
+            </div>
+
+            <div class="phone-screen hidden" id="phone-screen-freespace">
+              <div class="phone-status">
+                <span data-i18n="p_free_hdr">Live NAS Verification</span>
+                <span class="badge-lan">SHA-256 ✓</span>
+              </div>
+              <div class="mock-big-num">4.82 GB</div>
+              <div style="font-size:0.8rem;color:#c2b9ac;margin-bottom:10px" data-i18n="p_free_sub">Verified safe on your home drive</div>
+              <div class="mock-row">
+                <span data-i18n="p_keep30">Keep last 30 days on phone</span>
+                <span class="mock-pill-on" data-i18n="p_on3">ON</span>
+              </div>
+              <div class="mock-row">
+                <span>Camera + WhatsApp (418 files)</span>
+                <span class="mono badge-lan">4.82 GB</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Definitive Rewards & Roadmap -->
+    <section id="rewards" class="section section-sand">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="rew_kicker">Transparent Tiers</span>
+          <h2 class="section-title" data-i18n="rew_title">Simple pricing. Zero memory included.</h2>
+          <p class="section-desc" data-i18n="rew_desc">Every reward includes the Nubo unit, silicone feet &amp; dust caps, CE/UK power supply, and 90° USB-C cable. Insert your own microSD, USB stick, or SSD.</p>
+        </div>
+
+        <div class="rewards-grid">
+          <article class="reward-card reward-featured">
+            <div>
+              <span class="reward-badge" data-i18n="r1_badge">Limited · 50 units</span>
+              <h3 data-i18n="r1_title">Super Early Bird</h3>
+              <div class="reward-price">€69</div>
+              <div class="reward-meta" data-i18n="r1_meta">Storage not included · First 48h · EU &amp; UK</div>
+              <ul class="reward-list">
+                <li data-i18n="r1_b1">1× Nubo Home Cloud</li>
+                <li data-i18n="r1_b2">CE Power Supply + 90° USB-C + Silicone Feet</li>
+                <li data-i18n="r1_b3">Storage not included — add your own microSD, USB, or SSD</li>
+                <li data-i18n="r1_b4">Lifetime Nubo OS updates, €0 fees</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-primary btn-block select-tier-btn" data-tier="early69" data-i18n="r_btn">Alert me for €69 tier</button>
+          </article>
+
+          <article class="reward-card">
+            <div>
+              <span class="reward-badge" data-i18n="r2_badge">Main Kickstarter Tier</span>
+              <h3 data-i18n="r2_title">Kickstarter Edition</h3>
+              <div class="reward-price">€89</div>
+              <div class="reward-meta" data-i18n="r2_meta">Storage not included · Open quantity · EU &amp; UK</div>
+              <ul class="reward-list">
+                <li data-i18n="r2_b1">1× Nubo Home Cloud</li>
+                <li data-i18n="r2_b2">CE Power Supply + 90° USB-C + Silicone Feet</li>
+                <li data-i18n="r2_b3">Storage not included — add your own microSD, USB, or SSD</li>
+                <li data-i18n="r2_b4">Shipping estimated September 2027</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-secondary btn-block select-tier-btn" data-tier="kickstarter89" data-i18n="r2_btn">Alert me for €89 tier</button>
+          </article>
+
+          <article class="reward-card">
+            <div>
+              <span class="reward-badge" data-i18n="r3_badge">Save with 2 units · 100 packs</span>
+              <h3 data-i18n="r3_title">Family Pack (2×)</h3>
+              <div class="reward-price">€169</div>
+              <div class="reward-meta" data-i18n="r3_meta">Storage not included · 1 for home + 1 for parents</div>
+              <ul class="reward-list">
+                <li data-i18n="r3_b1">2× Nubo Home Clouds</li>
+                <li data-i18n="r3_b2">2× CE Power Supplies + 90° USB-C + Silicone Feet</li>
+                <li data-i18n="r3_b3">Storage not included — add your own microSDs, USBs, or SSDs</li>
+                <li data-i18n="r3_b4">Shipping estimated September 2027</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-secondary btn-block select-tier-btn" data-tier="family169" data-i18n="r3_btn">Alert me for €169 pack</button>
+          </article>
+        </div>
+
+        <!-- Roadmap -->
+        <div class="roadmap-grid">
+          <div class="roadmap-item">
+            <span class="roadmap-date" data-i18n="rm1_d">Dec 2026 – Apr 2027</span>
+            <h4 data-i18n="rm1_t">Pre-Launch &amp; Kickstarter</h4>
+            <p data-i18n="rm1_p">Early waitlist validation, hardware bench testing, and 30-day Kickstarter campaign opening April 2027.</p>
+          </div>
+
+          <div class="roadmap-item">
+            <span class="roadmap-date" data-i18n="rm2_d">May – Aug 2027</span>
+            <h4 data-i18n="rm2_t">CE/RED Certification &amp; Assembly</h4>
+            <p data-i18n="rm2_p">Final CE &amp; EU RED cybersecurity compliance, batch assembly, and quality testing across every unit.</p>
+          </div>
+
+          <div class="roadmap-item">
+            <span class="roadmap-date" data-i18n="rm3_d">September 2027</span>
+            <h4 data-i18n="rm3_t">EU &amp; UK Delivery</h4>
+            <p data-i18n="rm3_p">Tracked parcel fulfillment across the European Union and United Kingdom with local power adapters.</p>
+          </div>
+        </div>
+
+        <!-- Hardware Spec Strip -->
+        <div class="specs-strip">
+          <div>
+            <span class="spec-k" data-i18n="sp1_k">Dimensions</span>
+            <span class="spec-v" data-i18n="sp1_v">8 × 8 × 3 cm Light Oak</span>
+          </div>
+          <div>
+            <span class="spec-k" data-i18n="sp2_k">Compute / OS</span>
+            <span class="spec-v">ARM · 2 GB RAM · 16 GB eMMC</span>
+          </div>
+          <div>
+            <span class="spec-k" data-i18n="sp3_k">Storage &amp; I/O</span>
+            <span class="spec-v" data-i18n="sp3_v">Flush microSD + 2× USB-A · Wi-Fi 6</span>
+          </div>
+          <div>
+            <span class="spec-k" data-i18n="sp4_k">Mobile Support</span>
+            <span class="spec-v" data-i18n="sp4_v">Android native · iOS stretch goal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="faq_kicker">Straight Answers</span>
+          <h2 class="section-title" data-i18n="faq_title">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="q1">Why does Nubo not include a microSD card or SSD inside?</summary>
+            <p data-i18n="a1">Keeping photo storage user-supplied avoids flash markups, lets you reuse cards or drives you already own, and keeps your 24-month warranty clean while Nubo OS runs reliably on internal memory.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q2">Does it work outside my house on 4G/5G?</summary>
+            <p data-i18n="a2">By default Nubo works 100% on your home Wi-Fi so there are zero cloud relay servers and zero monthly subscriptions. Technical users who want remote access can still link their own free personal Tailscale or WireGuard tunnel.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q3">Can guests on my home Wi-Fi see my personal photos?</summary>
+            <p data-i18n="a3">No. You can create separate family profiles protected by a personal numeric PIN. Anyone visiting your Nubo address without unlocking a PIN only sees the lock screen.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q4">What phones are supported? What about iPhone (iOS)?</summary>
+            <p data-i18n="a4">The full web gallery, manual uploads, and Google Takeout import work from iPhone, Android, Mac, and PC browsers. Automatic background folder sync runs natively on Android today; a native iOS auto-backup app is planned as a campaign stretch goal.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q5">Is "Free up space on phone" safe to use?</summary>
+            <p data-i18n="a5">Yes. Before suggesting removal, the app checks every synced SHA-256 hash live against your Nubo box, keeps the last 30 days on your phone by default, and always triggers Android's native system delete confirmation.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q6">What happens if my microSD or USB drive wears out?</summary>
+            <p data-i18n="a6">Your OS lives separately on internal flash memory, so swapping storage never breaks Nubo. Originals live in plain /photos/YYYY/MM/ folders, our quick guide recommends durable High Endurance microSD cards, and USB-A ports support 1-click 2× mirror backup.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q7">Why focus on fast search instead of heavy AI face recognition in v1?</summary>
+            <p data-i18n="a7">Heavy AI models overheat compact 2 GB boards and slow down imports. Nubo v1 prioritizes instant browsing by date, month, album, favorites, filenames, and Memories while sipping ~2–4 W silently.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q8">Where will the April 2027 Kickstarter batch ship?</summary>
+            <p data-i18n="a8">Batch 1 focuses exclusively on the European Union and United Kingdom (September 2027 delivery) so every unit meets local CE/RED standards and ships with the right power plug.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section section-sand closing-cta">
+      <div class="container narrow">
+        <h2 class="section-title" data-i18n="close_title">Your family's memories deserve a home — not a monthly bill.</h2>
+        <p class="section-desc" data-i18n="close_desc">Join the pre-launch list before April 2027 to get first access to the 50 Super Early Bird units at €69.</p>
+        <div style="margin-top:24px">
+          <a href="#notify" class="btn btn-primary" data-i18n="close_btn">Get €69 launch alert →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span data-i18n="footer_copy">Nubo · Local-First Home Cloud · Dec 2026–Apr 2027 Campaign · EU &amp; UK Sep 2027</span>
+      <span> · </span>
+      <button type="button" class="link-btn" data-open-privacy data-i18n="privacy_link">Privacy Notice (GDPR)</button>
+    </div>
+  </footer>
+
+  <!-- GDPR Privacy Notice Modal -->
+  <div id="privacy-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
+    <div class="modal-card">
+      <button type="button" id="close-privacy-btn" class="modal-close" aria-label="Close">✕</button>
+      <h3 id="privacy-modal-title" data-i18n="priv_title">Privacy Notice (EU GDPR)</h3>
+      <p data-i18n="priv_p1">This pre-launch waitlist collects your email address and optional storage/tier preference solely to send launch updates for Nubo (campaign planned for April 2027).</p>
+      <p data-i18n="priv_p2">Legal basis: your explicit consent (Art. 6(1)(a) GDPR). No payment data is collected on this page.</p>
+      <p data-i18n="priv_p3">We never sell or rent your email to third parties. Every message includes an immediate unsubscribe option, or you can request deletion anytime.</p>
+      <p data-i18n="priv_p4">Data is retained only until campaign completion or earlier withdrawal of consent.</p>
+      <button type="button" id="ack-privacy-btn" class="btn btn-secondary btn-sm" data-i18n="priv_close">Close</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
