@@ -198,10 +198,10 @@
           </article>
 
           <article class="photo-card">
-            <img src="./assets/nubo-desk.jpg" alt="Nubo rear panel design render with flush microSD slot, USB-A ports with silicone dust cap, USB-C power port, and silicone feet" />
+            <img src="./assets/nubo-desk.jpg" alt="Nubo rear panel design render with Gigabit Ethernet RJ45 jack, USB-C power port, flush microSD slot, USB 3.0 Type-A port, and silicone feet" />
             <div class="photo-card-body">
-              <h3 data-i18n="g2_title">Flush microSD + 2× USB-A</h3>
-              <p data-i18n="g2_desc">Slide a microSD card flush in back so nothing sticks out, and keep both USB ports ready for external SSDs or 2× mirror backup.</p>
+              <h3 data-i18n="g2_title">Gigabit RJ45 · microSD · USB 3.0</h3>
+              <p data-i18n="g2_desc">Plug the included flat Cat6 cable into your router or mesh node, click your microSD flush in back, and use USB 3.0 for fast external SSDs or 2× backup.</p>
             </div>
           </article>
 
@@ -218,12 +218,12 @@
         <div class="alu-blueprint">
           <div class="alu-blueprint-head">
             <h3 data-i18n="bp_title">Clean front. Every port neatly tucked in back.</h3>
-            <span class="alu-pill" data-i18n="bp_pill">microSD (hidden) · 2× USB-A · USB-C</span>
+            <span class="alu-pill" data-i18n="bp_pill">Gigabit RJ45 · USB-C · Flush microSD · USB 3.0</span>
           </div>
 
           <div class="alu-blueprint-grid">
             <div class="alu-svg-wrap">
-              <svg viewBox="0 0 640 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nubo rear view schematic showing USB-C power port, hidden flush microSD slot, dual USB-A ports with silicone dust cap, and silicone feet">
+              <svg viewBox="0 0 640 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nubo rear view schematic showing Gigabit RJ45 Ethernet port, USB-C power port, hidden flush microSD slot, USB 3.0 Type-A port, and silicone feet">
                 <defs>
                   <linearGradient id="oakTop" x1="0" y1="0" x2="1" y2="1">
                     <stop offset="0%" stop-color="#DFC49B" />
@@ -253,26 +253,28 @@
                 <rect x="74" y="88" width="492" height="120" rx="14" fill="url(#backPlate)" stroke="#A5ACB6" stroke-width="2" />
                 <rect x="64" y="208" width="512" height="12" rx="4" fill="#C9CFD7" stroke="#9EA5AF" stroke-width="1.5" />
 
-                <!-- 1. USB-C 5V Power Port -->
-                <rect x="116" y="136" width="52" height="22" rx="11" fill="#292524" stroke="#78818D" stroke-width="1.5" />
-                <rect x="128" y="145" width="28" height="4" rx="2" fill="#A8A29E" />
-                <text x="142" y="182" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB-C 5V</text>
+                <!-- 1. Gigabit RJ45 Ethernet Port -->
+                <rect x="124" y="122" width="72" height="44" rx="4" fill="#292524" stroke="#78818D" stroke-width="1.5" />
+                <rect x="132" y="128" width="56" height="28" rx="2" fill="#1C1917" />
+                <rect x="148" y="156" width="24" height="6" rx="1.5" fill="#1C1917" />
+                <line x1="138" y1="133" x2="182" y2="133" stroke="#D9A045" stroke-width="2" stroke-dasharray="3 3" />
+                <text x="160" y="186" text-anchor="middle" fill="#2F664D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">GbE RJ45</text>
 
-                <!-- 2. Flush microSD Slot + Card -->
-                <rect x="210" y="140" width="76" height="13" rx="3" fill="#292524" stroke="#78818D" stroke-width="1.5" />
-                <rect x="220" y="143" width="56" height="7" rx="1.5" fill="#1C1917" />
-                <path d="M226 144 L270 144 L270 155 L226 155 Z" fill="#3B3734" stroke="#D9A045" stroke-width="1" />
-                <text x="248" y="182" text-anchor="middle" fill="#2F664D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">microSD</text>
+                <!-- 2. USB-C 5V Power Port -->
+                <rect x="230" y="134" width="52" height="22" rx="11" fill="#292524" stroke="#78818D" stroke-width="1.5" />
+                <rect x="242" y="143" width="28" height="4" rx="2" fill="#A8A29E" />
+                <text x="256" y="186" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB-C 5V</text>
 
-                <!-- 3. USB-A Port 1 -->
-                <rect x="330" y="131" width="76" height="30" rx="4" fill="#292524" stroke="#78818D" stroke-width="1.5" />
-                <rect x="338" y="137" width="60" height="8" rx="1.5" fill="#2563EB" opacity="0.85" />
-                <text x="368" y="182" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB-A 1</text>
+                <!-- 3. Flush microSD Slot + Card -->
+                <rect x="318" y="139" width="76" height="12" rx="3" fill="#292524" stroke="#78818D" stroke-width="1.5" />
+                <rect x="328" y="142" width="56" height="6" rx="1.5" fill="#1C1917" />
+                <rect x="334" y="143" width="44" height="4" rx="1" fill="#3B3734" stroke="#D9A045" stroke-width="0.75" />
+                <text x="356" y="186" text-anchor="middle" fill="#2F664D" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">microSD</text>
 
-                <!-- 4. USB-A Port 2 (Silicone Dust Cap fitted) -->
-                <rect x="434" y="131" width="76" height="30" rx="5" fill="#57534E" stroke="#292524" stroke-width="1.5" />
-                <rect x="444" y="139" width="56" height="14" rx="3" fill="#44403C" />
-                <text x="472" y="182" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB-A 2 (CAP)</text>
+                <!-- 4. USB 3.0 Type-A Port -->
+                <rect x="434" y="130" width="76" height="30" rx="4" fill="#292524" stroke="#78818D" stroke-width="1.5" />
+                <rect x="442" y="136" width="60" height="8" rx="1.5" fill="#2563EB" opacity="0.9" />
+                <text x="472" y="186" text-anchor="middle" fill="#44403C" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">USB 3.0</text>
 
                 <text x="320" y="114" text-anchor="middle" fill="#575F6B" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">NUBO · CE · QR</text>
                 <text x="320" y="60" text-anchor="middle" fill="#5E4020" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="700">NUBO · REAR VIEW</text>
@@ -286,16 +288,16 @@
                 <span data-i18n="bp_c1_d">Click your own microSD card flush inside the back panel (up to 1.5 TB) with nothing sticking out.</span>
               </div>
               <div class="alu-callout">
-                <strong data-i18n="bp_c2_t">2× USB-A + Silicone Dust Caps</strong>
-                <span data-i18n="bp_c2_d">Plug in a portable SSD or run 1-click 2× backup onto a spare USB drive; close unused ports with included silicone caps.</span>
+                <strong data-i18n="bp_c2_t">USB 3.0 Type-A + Dust Cap</strong>
+                <span data-i18n="bp_c2_d">Plug in a fast external SSD or run 1-click 2× backup onto any USB drive; close it with the included silicone cap when free.</span>
               </div>
               <div class="alu-callout">
                 <strong data-i18n="bp_c3_t">Silent &amp; Raised on Silicone Feet</strong>
                 <span data-i18n="bp_c3_d">No fans and no scratching — four soft silicone feet lift the base slightly for quiet passive airflow.</span>
               </div>
               <div class="alu-callout">
-                <strong data-i18n="bp_c4_t">Fast Home Wi-Fi 6</strong>
-                <span data-i18n="bp_c4_d">Designed so wireless signal stays strong behind furniture or TV cabinets anywhere in your home.</span>
+                <strong data-i18n="bp_c4_t">Rock-Solid Gigabit Ethernet</strong>
+                <span data-i18n="bp_c4_d">Connects to your router or mesh node with the included flat Cat6 cable — no Wi-Fi drops behind cabinets, while your phone still syncs wirelessly.</span>
               </div>
             </div>
           </div>
@@ -307,7 +309,7 @@
     <section id="how" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker" data-i18n="how_kicker">60-Second Setup</span>
+          <span class="section-kicker" data-i18n="how_kicker">30-Second Ethernet Setup</span>
           <h2 class="section-title" data-i18n="how_title">Three quiet steps. Then forget about it.</h2>
           <p class="section-desc" data-i18n="how_desc">Built around local-first reliability — no router port-forwarding and no corporate relay servers.</p>
         </div>
@@ -315,14 +317,14 @@
         <div class="steps-grid">
           <div class="step-card">
             <span class="step-num">01</span>
-            <h3 data-i18n="s1_title">Insert microSD (or USB/SSD) &amp; power</h3>
-            <p data-i18n="s1_desc">Click your microSD card into the back slot (or plug in a USB SSD), connect the 90° USB-C cable, and select your Wi-Fi once.</p>
+            <h3 data-i18n="s1_title">Insert storage, power &amp; Cat6 cable</h3>
+            <p data-i18n="s1_desc">Click your microSD card flush in back (or plug an SSD into USB 3.0), connect 90° USB-C power, and plug the included flat Cat6 cable into your router or mesh node.</p>
           </div>
 
           <div class="step-card">
             <span class="step-num">02</span>
             <h3 data-i18n="s2_title">Zero-IP auto discovery</h3>
-            <p data-i18n="s2_desc">Open the Nubo app at home: it finds your box automatically over UDP and local Wi-Fi — never type an IP address again.</p>
+            <p data-i18n="s2_desc">Open the Nubo app on your home Wi-Fi: it finds your box automatically via local UDP discovery — never type an IP address again.</p>
           </div>
 
           <div class="step-card">
@@ -376,7 +378,7 @@
                 <td><strong data-i18n="r_nv_early">Nubo (Super Early Bird)</strong></td>
                 <td data-i18n="r_nv_where">100% private in your home</td>
                 <td class="price-good mono" data-i18n="r_nv_early_cost">€69 once (+ your microSD/USB)</td>
-                <td data-i18n="r_nv_ease">Ready in 60 seconds</td>
+                <td data-i18n="r_nv_ease">Ready in 30 seconds</td>
               </tr>
               <tr class="row-highlight">
                 <td><strong data-i18n="r_nv_std">Nubo (Kickstarter Edition)</strong></td>
@@ -396,7 +398,7 @@
     <section id="features" class="section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker" data-i18n="feat_kicker">Software Built &amp; Running Today (v1.5)</span>
+          <span class="section-kicker" data-i18n="feat_kicker">Software Built &amp; Running Today (v1.6)</span>
           <h2 class="section-title" data-i18n="feat_title">Software crafted around real families</h2>
           <p class="section-desc" data-i18n="feat_desc">Before manufacturing batch hardware, we built the real server and native Android app first — everything below runs today.</p>
         </div>
@@ -418,7 +420,7 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
               </div>
               <div>
-                <h3 data-i18n="f2_t">Zero-IP Wi-Fi Discovery</h3>
+                <h3 data-i18n="f2_t">Zero-IP LAN &amp; Wi-Fi Discovery</h3>
                 <p data-i18n="f2_d">Automatic UDP broadcast and subnet fallback locates your box instantly if your router assigns a new IP.</p>
               </div>
             </article>
@@ -458,14 +460,14 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="9" height="12" rx="2"/><rect x="13" y="6" width="9" height="12" rx="2"/><path d="M7 10v4"/><path d="M17 10v4"/></svg>
               </div>
               <div>
-                <h3 data-i18n="f6_t">Dual-Drive 2× Backup</h3>
-                <p data-i18n="f6_d">Run your daily vault on flush microSD and plug any spare USB/SSD into USB-A to duplicate your entire archive in one click.</p>
+                <h3 data-i18n="f6_t">2× Drive Mirror Backup</h3>
+                <p data-i18n="f6_d">Run your daily vault on flush microSD and plug an external SSD or thumb drive into the USB 3.0 port to duplicate your entire archive in one click.</p>
               </div>
             </article>
           </div>
 
           <!-- Interactive Phone Preview -->
-          <aside class="phone-panel" aria-label="Interactive Nubo v1.5 app preview">
+          <aside class="phone-panel" aria-label="Interactive Nubo v1.6 app preview">
             <div class="phone-tabs" role="tablist">
               <button type="button" class="phone-tab active" data-tab="pin" data-i18n="ptab_pin">Family PIN</button>
               <button type="button" class="phone-tab" data-tab="sync" data-i18n="ptab_sync">Zero-IP Sync</button>
@@ -474,7 +476,7 @@
 
             <div class="phone-screen" id="phone-screen-pin">
               <div class="phone-status">
-                <span>Nubo v1.5</span>
+                <span>Nubo v1.6</span>
                 <span class="badge-lan" data-i18n="p_lan_ok">● Home Wi-Fi</span>
               </div>
               <div class="mock-profile-list">
@@ -537,7 +539,7 @@
         <div class="section-head">
           <span class="section-kicker" data-i18n="rew_kicker">Transparent Tiers</span>
           <h2 class="section-title" data-i18n="rew_title">Simple pricing. Zero memory included.</h2>
-          <p class="section-desc" data-i18n="rew_desc">Every reward includes the Nubo unit, silicone feet &amp; dust caps, CE/UK power supply, and 90° USB-C cable. Insert your own microSD, USB stick, or SSD.</p>
+          <p class="section-desc" data-i18n="rew_desc">Every reward includes the Nubo unit, silicone feet &amp; dust cap, CE/UK power supply, 90° USB-C cable, and flat Cat6 Ethernet cable. Insert your own microSD or USB 3.0 SSD.</p>
         </div>
 
         <div class="rewards-grid">
@@ -549,7 +551,7 @@
               <div class="reward-meta" data-i18n="r1_meta">Storage not included · First 48h · EU &amp; UK</div>
               <ul class="reward-list">
                 <li data-i18n="r1_b1">1× Nubo Home Cloud</li>
-                <li data-i18n="r1_b2">CE Power Supply + 90° USB-C + Silicone Feet</li>
+                <li data-i18n="r1_b2">CE Power Supply + 90° USB-C + Flat Cat6 Cable + Feet</li>
                 <li data-i18n="r1_b3">Storage not included — add your own microSD, USB, or SSD</li>
                 <li data-i18n="r1_b4">Lifetime Nubo OS updates, €0 fees</li>
               </ul>
@@ -565,7 +567,7 @@
               <div class="reward-meta" data-i18n="r2_meta">Storage not included · Open quantity · EU &amp; UK</div>
               <ul class="reward-list">
                 <li data-i18n="r2_b1">1× Nubo Home Cloud</li>
-                <li data-i18n="r2_b2">CE Power Supply + 90° USB-C + Silicone Feet</li>
+                <li data-i18n="r2_b2">CE Power Supply + 90° USB-C + Flat Cat6 Cable + Feet</li>
                 <li data-i18n="r2_b3">Storage not included — add your own microSD, USB, or SSD</li>
                 <li data-i18n="r2_b4">Shipping estimated September 2027</li>
               </ul>
@@ -581,7 +583,7 @@
               <div class="reward-meta" data-i18n="r3_meta">Storage not included · 1 for home + 1 for parents</div>
               <ul class="reward-list">
                 <li data-i18n="r3_b1">2× Nubo Home Clouds</li>
-                <li data-i18n="r3_b2">2× CE Power Supplies + 90° USB-C + Silicone Feet</li>
+                <li data-i18n="r3_b2">2× CE Power Supplies + 90° USB-C + Flat Cat6 Cables + Feet</li>
                 <li data-i18n="r3_b3">Storage not included — add your own microSDs, USBs, or SSDs</li>
                 <li data-i18n="r3_b4">Shipping estimated September 2027</li>
               </ul>
@@ -600,8 +602,8 @@
 
           <div class="roadmap-item">
             <span class="roadmap-date" data-i18n="rm2_d">May – Aug 2027</span>
-            <h4 data-i18n="rm2_t">CE/RED Certification &amp; Assembly</h4>
-            <p data-i18n="rm2_p">Final CE &amp; EU RED cybersecurity compliance, batch assembly, and quality testing across every unit.</p>
+            <h4 data-i18n="rm2_t">CE EMC Certification &amp; Assembly</h4>
+            <p data-i18n="rm2_p">Final EU CE EMC compliance (no onboard radio), batch assembly, and quality testing across every unit.</p>
           </div>
 
           <div class="roadmap-item">
@@ -619,11 +621,11 @@
           </div>
           <div>
             <span class="spec-k" data-i18n="sp2_k">Compute / OS</span>
-            <span class="spec-v">ARM · 2 GB RAM · 16 GB eMMC</span>
+            <span class="spec-v">ARM · 2 GB RAM · 32 GB eMMC</span>
           </div>
           <div>
             <span class="spec-k" data-i18n="sp3_k">Storage &amp; I/O</span>
-            <span class="spec-v" data-i18n="sp3_v">Flush microSD + 2× USB-A · Wi-Fi 6</span>
+            <span class="spec-v" data-i18n="sp3_v">Flush microSD + USB 3.0 · Gigabit Ethernet</span>
           </div>
           <div>
             <span class="spec-k" data-i18n="sp4_k">Mobile Support</span>
@@ -669,7 +671,7 @@
 
           <details class="faq-item">
             <summary data-i18n="q6">What happens if my microSD or USB drive wears out?</summary>
-            <p data-i18n="a6">Your OS lives separately on internal flash memory, so swapping storage never breaks Nubo. Originals live in plain /photos/YYYY/MM/ folders, our quick guide recommends durable High Endurance microSD cards, and USB-A ports support 1-click 2× mirror backup.</p>
+            <p data-i18n="a6">Your OS lives separately on internal 32 GB eMMC flash, so swapping storage never breaks Nubo. Originals live in plain /photos/YYYY/MM/ folders, our quick guide recommends durable High Endurance microSD cards, and the USB 3.0 Type-A port supports 1-click 2× mirror backup.</p>
           </details>
 
           <details class="faq-item">
@@ -679,7 +681,12 @@
 
           <details class="faq-item">
             <summary data-i18n="q8">Where will the April 2027 Kickstarter batch ship?</summary>
-            <p data-i18n="a8">Batch 1 focuses exclusively on the European Union and United Kingdom (September 2027 delivery) so every unit meets local CE/RED standards and ships with the right power plug.</p>
+            <p data-i18n="a8">Batch 1 focuses on the European Union and United Kingdom (September 2027 delivery, with UK VAT/PSTI compliance signed off before dispatch) so every unit meets local CE EMC standards and ships with the right power plug.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="q9">Why does the Nubo box connect via Ethernet instead of Wi-Fi? Does my phone still sync wirelessly?</summary>
+            <p data-i18n="a9">Yes — your phone always backs up wirelessly over your existing home Wi-Fi. Plugging the Nubo box itself into your router or mesh node with the included flat Cat6 Gigabit cable prevents Wi-Fi drops behind cabinets, eliminates hotspot setup friction, delivers full USB 3.0 speed, and keeps hardware radio-free for simpler CE EMC certification.</p>
           </details>
         </div>
       </div>
